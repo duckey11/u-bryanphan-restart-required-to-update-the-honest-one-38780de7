@@ -10,7 +10,7 @@ import stat
 
 LINE = (
     "Dave hit 'Remind me later' for the ninth time, so Windows restarted "
-    "itself mid-sentence and took his 40 unsaved tabs, his spreadsheet, "
+    "itself mid-sentence and took his 40 unsaved tabs, his Q3 budget, "
     "and his resignation letter."
 )
 
