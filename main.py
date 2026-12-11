@@ -9,9 +9,9 @@ import os
 import stat
 
 LINE = (
-    "Restart required, Priya: in 4 minutes I will close your unsaved "
-    "wedding speech, due at tonight's toast, to move the Settings icon "
-    "2 pixels left."
+    "Restart required, Priya: in 4 minutes I'll close the unsaved wedding "
+    "speech you're giving at tonight's toast, just to move the Settings "
+    "icon 2 pixels left."
 )
 
 
