@@ -9,9 +9,9 @@ import os
 import stat
 
 LINE = (
-    "Dave hit 'Remind me later' for the ninth time, so Windows restarted "
-    "itself mid-sentence and took his 40 unsaved tabs, his Q3 budget, "
-    "and his resignation letter."
+    "Restart required, Priya: in 4 minutes I will close your unsaved "
+    "wedding speech, due at tonight's toast, to move the Settings icon "
+    "2 pixels left."
 )
 
 
