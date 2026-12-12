@@ -6,7 +6,7 @@ import os
 LINE = (
     "Restart required, Maya. I reboot in 15 seconds; your checkout timer "
     "has 42 seconds left on the 2 front-row tickets you queued 3 hours "
-    "for, and this update renames Recycle Bin to Trash. Enjoy row Z."
+    "for, and it just renames Recycle Bin to Trash. Enjoy row Z."
 )
 
 
